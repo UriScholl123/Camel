@@ -1,0 +1,18 @@
+body {
+background-color: #d9aa11;
+}
+
+#main-img {
+position: absolute;
+
+left: 50px;
+top: 50px;
+
+width: 500px;
+}
+
+#main-text {
+position: absolute;
+top: 470px;
+left: 220px;
+}
